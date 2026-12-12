@@ -1,8 +1,12 @@
 # Triage — Clinical intelligence. Patient privacy.
 
-A standalone **interactive design prototype** exploring clinical AI decision support, human oversight, synthetic patient records and data governance.
+A standalone **interactive demonstration of selected product design work from a broader enterprise healthcare AI project**, focused on clinical decision support, clinician oversight and privacy-conscious use of health data.
 
-**Built for design research and portfolio demonstrations. Not a medical device or clinical decision tool.** All patient information, diagnostic results, confidence scores, transformations, and governance decisions are simulated. No genuine anonymization, risk measurement, machine learning, model retraining, patient processing, or backend persistence occurs.
+**Professional work, illustrative demonstration:** The enterprise contribution was real, but this public demo represents only a selected part of a larger project. It is not a production clinical system or a medical device. The displayed patient information, diagnostic results, confidence scores, example transformations and governance actions are illustrative. No genuine anonymization, risk measurement, machine learning, model retraining, patient processing, or backend persistence occurs.
+
+## Scope and attribution
+
+Triage shows a *selected workflow* from the author's enterprise healthcare AI design experience rather than a complete depiction of the original project. The separate Synthetic Data Lab and governance explorer were developed as presentation extensions for this public standalone demo. The exact enterprise project scope, outcomes and individual responsibilities are not exhaustively documented here, and should not be inferred from those extensions.
 
 ## Development
 
@@ -19,8 +23,8 @@ Open the URL Vite prints. The deployment uses base path `/clinical-ai-triage/`.
 ## What to explore
 
 1. **Clinical workflow:** Original interactive prototype with patient intake, explainable (scripted) diagnostic suggestions, clinician override and a privacy checkpoint.
-2. **Synthetic Data Lab:** Fictional source-versus-transformed record, adjustable example transformation intensity and clearly labeled hypothetical utility/privacy trade-offs.
-3. **Governance:** Explicit human approval, training eligibility decision and a session-only simulated audit timeline.
+2. **Synthetic Data Lab (demo extension):** Fictional source-versus-transformed record, conceptual transformation slider and discussion of privacy/utility trade-offs. Added to explain the concept, not represented as an exact enterprise-delivered screen.
+3. **Governance (demo extension):** Illustrative human approval, training eligibility decision and session-only simulated audit timeline. Not represented as an exact enterprise-delivered screen.
 
 ## Source preservation
 
