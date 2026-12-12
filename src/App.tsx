@@ -37,32 +37,38 @@ export default function App() {
           <span className="brand-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M3 16h7l4-9 5 18 4-9h6" stroke="currentColor" strokeWidth="2.6" fill="none" strokeLinecap="round" strokeLinejoin="round"/></svg></span>
           <span>triage<span className="brand-dot">.</span><small>CLINICAL INTELLIGENCE</small></span>
         </a>
-        <div className="side-label">RESEARCH PROTOTYPE</div>
+        <div className="side-label">ENTERPRISE WORK DEMONSTRATION</div>
         <nav className="side-nav" aria-label="Demo navigation">
           <button className={tab === "workflow" ? "selected" : ""} onClick={() => goTo("workflow")}><span>01</span> Clinical workflow</button>
           <button className={tab === "lab" ? "selected" : ""} onClick={() => goTo("lab")}><span>02</span> Synthetic Data Lab</button>
           <button className={tab === "governance" ? "selected" : ""} onClick={() => goTo("governance")}><span>03</span> Governance & audit</button>
         </nav>
         <div className="sidebar-bottom">
-          <div className="simulated"><span className="status-dot"/> SIMULATED ENVIRONMENT</div>
-          <p>Designed for interaction research. No real patient records, AI inference, synthetic-data generation or model training occur.</p>
+          <div className="simulated"><span className="status-dot"/> SELECTED ENTERPRISE WORK</div>
+          <p>A focused demonstration of product design work from a larger enterprise healthcare AI project. The demo uses fictional records and scripted outputs; it does not process patient data or run clinical AI.</p>
           <a href="https://www.farahzainab.com/" target="_blank" rel="noreferrer">View Farah's portfolio ↗</a>
         </div>
       </aside>
 
       <div className="main-shell">
-        <header className="topbar"><span>PRODUCT EXPLORATION <span className="slash">/</span> {tab === "workflow" ? "CLINICAL WORKFLOW" : tab === "lab" ? "SYNTHETIC DATA LAB" : "GOVERNANCE"}</span><span className="top-right"><span className="status-dot"/> Demo data only</span></header>
+        <header className="topbar"><span>ENTERPRISE PRODUCT EXPERIENCE <span className="slash">/</span> {tab === "workflow" ? "CLINICAL WORKFLOW" : tab === "lab" ? "SYNTHETIC DATA LAB" : "GOVERNANCE"}</span><span className="top-right"><span className="status-dot"/> Demo data only</span></header>
         <main id="home" className="main-content">
           {tab === "workflow" && <>
-            <div className="page-intro"><span className="eyebrow">01 / CLINICAL DECISION SUPPORT</span><h1>Clinical decisions,<br/><em>with human oversight.</em></h1><p>Explore a simulated patient intake, inspect the rationale behind scripted AI recommendations, then decide how the fictional case could inform future research.</p></div>
-            <div className="notice"><strong>Research demonstration.</strong> Diagnosis suggestions and percentages are prewritten examples, not outputs from a clinical AI model. Do not use for medical decisions.</div>
+            <div className="page-intro"><span className="eyebrow">01 / CLINICAL DECISION SUPPORT</span><h1>Clinical decisions,<br/><em>with human oversight.</em></h1><p>Explore a selected clinical AI workflow from a broader enterprise healthcare project: patient intake, explainable recommendations, clinician review and privacy-conscious handling of health information.</p></div>
+            <div className="notice"><strong>About this demonstration.</strong> This experience represents selected enterprise product design work, not the entire project. Patient details, diagnosis suggestions and confidence percentages are illustrative, not live clinical AI outputs. Not for medical use.</div>
+            <section className="panel" aria-label="About this demonstration">
+              <span className="eyebrow">ABOUT THIS DEMONSTRATION</span>
+              <h2>One part of a larger enterprise project.</h2>
+              <p>This interactive experience presents a selected part of enterprise healthcare AI product design work I contributed to. The focus is on clinical decision support, human oversight and privacy-conscious handling of patient information.</p>
+              <p>To make the workflow publicly explorable, patient details and AI outputs are illustrative. The separate Synthetic Data Lab and governance explorer are presentation extensions created for this demo; they are not claims about the exact screens delivered in the enterprise engagement.</p>
+            </section>
             <div className="legacy-wrap"><TriageSection compact /></div>
             <div className="next-card"><div><span className="eyebrow">NEXT / PATIENT PRIVACY</span><h2>What happens to the data?</h2><p>See how a fictional source record could be represented through an illustrative synthetic equivalent.</p></div><button className="primary" onClick={() => goTo("lab")}>Open Synthetic Data Lab →</button></div>
           </>}
 
           {tab === "lab" && <>
-            <div className="page-intro"><span className="eyebrow">02 / SYNTHETIC DATA LAB</span><h1>Preserve the insight.<br/><em>Protect the identity.</em></h1><p>Compare a fictional patient record with a hypothetical transformed example. Explore why privacy needs validation, not just identifiers removed.</p></div>
-            <div className="notice"><strong>Illustrative transformations only.</strong> No synthetic generator or privacy assessment runs here. Changed values do not establish that a record is anonymous or safe to train on.</div>
+            <div className="page-intro"><span className="eyebrow">02 / SYNTHETIC DATA LAB</span><h1>Preserve the insight.<br/><em>Protect the identity.</em></h1><p>Explore an additional interactive explanation of privacy-conscious patient-data handling. This standalone lab extends the demonstration and is not presented as an exact replica of an enterprise-delivered screen.</p></div>
+            <div className="notice"><strong>Extended demo interaction.</strong> This comparison and slider were added to communicate the design concept; they are not claimed as original enterprise screens. No synthetic generator or privacy assessment runs here. Changed values do not establish that a record is anonymous or safe to train on.</div>
             <div className="lab-grid">
               <section className="record-card"><div className="record-heading"><span className="eyebrow">ORIGINAL · FICTIONAL</span><span className="tiny-tag">Source record</span></div><h2>Patient information</h2>{sourceRows.map(row => <div className="record-row" key={row[0]}><span>{row[0]}</span><strong>{row[1]}</strong></div>)}</section>
               <section className="record-card transformed"><div className="record-heading"><span className="eyebrow">TRANSFORMED · EXAMPLE</span><span className="tiny-tag mint">Concept only</span></div><h2>Illustrative equivalent</h2>{sourceRows.map(row => <div className="record-row" key={row[0]}><span>{row[0]}</span><strong>{row[2]}</strong></div>)}</section>
@@ -73,7 +79,7 @@ export default function App() {
           </>}
 
           {tab === "governance" && <>
-            <div className="page-intro"><span className="eyebrow">03 / GOVERNANCE & AUDIT</span><h1>Keep people<br/><em>in control.</em></h1><p>Make simulated approvals visible and traceable. This session-only audit trail exists to demonstrate human oversight, not to represent an actual hospital record system.</p></div>
+            <div className="page-intro"><span className="eyebrow">03 / GOVERNANCE & AUDIT</span><h1>Keep people<br/><em>in control.</em></h1><p>Explore an additional demonstration of human review, training eligibility and traceability. The controls illustrate the principles without implying the enterprise system used these exact screens.</p></div>
             <div className="governance-grid">
               <section className="panel"><span className="eyebrow">CLINICIAN CHECKPOINT</span><h2>Human review</h2><p>The example case and the hypothetical transformed representation require review before any downstream use.</p><div className="decision-state"><span className={approved ? "state approved" : "state pending"}>{approved ? "✓ Approved in demo" : "○ Review pending"}</span><span>Illustrative decision only</span></div><button className="primary full" onClick={() => {setApproved(value=>!value);if(approved) setEligible(false); logAction(approved ? "Approval withdrawn" : "Demo review approved", "Session-only demonstration; not a medical approval.")}}>{approved ? "Withdraw approval" : "Approve fictional case"}</button></section>
               <section className="panel"><span className="eyebrow">DOWNSTREAM TRAINING</span><h2>Eligibility decision</h2><p>In real systems, synthetic data must be evaluated for privacy, quality, fairness, and suitability for the specific use case.</p><div className="decision-state"><span className={eligible ? "state approved" : "state pending"}>{eligible ? "✓ Flagged eligible in demo" : "○ Not yet eligible"}</span><span>No model training occurs</span></div><button className="secondary full" disabled={!approved} onClick={() => {setEligible(value=>!value);logAction(eligible ? "Demo eligibility revoked" : "Demo eligibility flagged", "Eligibility is illustrative; no data exported or used for training.")}}>{eligible ? "Revoke demo eligibility" : "Flag as demo-eligible"}</button></section>
@@ -82,7 +88,7 @@ export default function App() {
             <div className="next-card"><div><span className="eyebrow">REVISIT THE PROTOTYPE</span><h2>Back to clinical intake</h2><p>Restart the walkthrough or return to the Synthetic Data Lab.</p></div><button className="primary" onClick={() => goTo("workflow")}>Clinical workflow →</button></div>
           </>}
         </main>
-        <footer className="site-footer"><span>triage. · Interactive research prototype · Not for clinical use</span><span>Designed by Farah Zainab · <a href="https://www.farahzainab.com" target="_blank" rel="noreferrer">Portfolio ↗</a></span></footer>
+        <footer className="site-footer"><span>triage. · Selected enterprise product design work · Demonstration only</span><span>Designed by Farah Zainab · <a href="https://www.farahzainab.com" target="_blank" rel="noreferrer">Portfolio ↗</a></span></footer>
       </div>
     </div>
   )
