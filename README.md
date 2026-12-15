@@ -1,5 +1,17 @@
 # Triage — Clinical intelligence. Patient privacy.
 
+## Project overview
+
+**Focus:** Clinical decision support, human oversight and privacy-conscious interaction design.
+
+[Interactive demo](https://farah-zainab.github.io/clinical-ai-triage/) · [Portfolio](https://www.farahzainab.com/)
+
+### Design decisions
+
+- Keep clinicians in control through explicit review and override interactions.
+- Make privacy checkpoints visible within the workflow rather than hiding them in settings.
+- Separate the original professional design demonstration from illustrative governance and synthetic-data extensions.
+
 A standalone **interactive demonstration of selected product design work from a broader enterprise healthcare AI project**, focused on clinical decision support, clinician oversight and privacy-conscious use of health data.
 
 **Professional work, illustrative demonstration:** The enterprise contribution was real, but this public demo represents only a selected part of a larger project. It is not a production clinical system or a medical device. The displayed patient information, diagnostic results, confidence scores, example transformations and governance actions are illustrative. No genuine anonymization, risk measurement, machine learning, model retraining, patient processing, or backend persistence occurs.
