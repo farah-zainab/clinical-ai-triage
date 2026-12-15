@@ -4,6 +4,16 @@ A standalone **interactive demonstration of selected product design work from a 
 
 **Professional work, illustrative demonstration:** The enterprise contribution was real, but this public demo represents only a selected part of a larger project. It is not a production clinical system or a medical device. The displayed patient information, diagnostic results, confidence scores, example transformations and governance actions are illustrative. No genuine anonymization, risk measurement, machine learning, model retraining, patient processing, or backend persistence occurs.
 
+
+## Product design focus
+
+This demonstration explores how a clinician can inspect a scripted recommendation, retain decision authority and encounter a privacy checkpoint before downstream use. The public presentation extensions illustrate governance concepts rather than implementing real clinical or privacy guarantees.
+
+### Technical overview
+
+React, TypeScript, Vite and Tailwind CSS. The repository defines a GitHub Pages build and deployment workflow. The package scripts provide development and production builds; no automated test script is declared. Clinical validity and accessibility conformance are not established by this demo.
+
+
 ## Scope and attribution
 
 Triage shows a *selected workflow* from the author's enterprise healthcare AI design experience rather than a complete depiction of the original project. The separate Synthetic Data Lab and governance explorer were developed as presentation extensions for this public standalone demo. The exact enterprise project scope, outcomes and individual responsibilities are not exhaustively documented here, and should not be inferred from those extensions.
