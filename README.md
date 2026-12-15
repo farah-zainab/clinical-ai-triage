@@ -36,6 +36,6 @@ The repository includes `.github/workflows/pages.yml` to publish the `dist` fold
 
 GitHub Pages generally requires a public repository on GitHub Free. In **Settings → Pages**, choose **GitHub Actions** as the build and deployment source, then run the workflow on `main`. Publishing is a separate step; committing a development branch does not make the demo live.
 
-Expected site: https://farah-zainab.github.io/clinical-ai-triage/
+Expected site: https://farahzn.github.io/clinical-ai-triage/
 
 Designed by Farah Zainab • https://www.farahzainab.com/
